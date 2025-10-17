@@ -1,0 +1,61 @@
+-- bootstrap lazy.nvim, LazyVim and your plugins
+
+require("config.lazy")
+
+-- vim.cmd([[
+-- " Fondo principal
+-- hi Normal         guibg=NONE ctermbg=NONE
+-- hi NormalNC       guibg=NONE ctermbg=NONE
+-- hi EndOfBuffer    guibg=NONE ctermbg=NONE
+-- hi LineNr         guibg=NONE ctermbg=NONE
+-- hi CursorLine     guibg=NONE ctermbg=NONE
+-- hi CursorLineNr   guibg=NONE ctermbg=NONE
+-- hi SignColumn     guibg=NONE ctermbg=NONE
+--
+-- " Separadores y splits
+-- hi VertSplit      guibg=NONE ctermbg=NONE
+-- hi WinSeparator   guibg=NONE ctermbg=NONE guifg=NONE ctermfg=NONE
+--
+-- " Tabs arriba (si usás bufferline)
+-- hi TabLine        guibg=NONE ctermbg=NONE
+-- hi TabLineSel     guibg=NONE ctermbg=NONE
+-- hi TabLineFill    guibg=NONE ctermbg=NONE
+--
+-- " Barra flotante y menús
+-- hi Pmenu          guibg=NONE ctermbg=NONE
+-- hi FloatBorder    guibg=NONE ctermbg=NONE
+-- hi NormalFloat    guibg=NONE ctermbg=NONE
+-- hi TelescopeNormal guibg=NONE ctermbg=NONE
+--
+-- " WinBar (por si hay encabezados flotantes)
+-- hi WinBar         guibg=NONE ctermbg=NONE guifg=NONE ctermfg=NONE
+-- hi WinBarNC       guibg=NONE ctermbg=NONE guifg=NONE ctermfg=NONE
+--
+-- " MsgArea (mensajes abajo)
+-- hi MsgArea        guibg=NONE ctermbg=NONE
+--
+-- " StatusLine base
+-- hi StatusLine     guibg=NONE ctermbg=NONE
+-- hi StatusLineNC   guibg=NONE ctermbg=NONE
+--
+-- " StatusLine si usás lualine
+-- hi lualine_a_normal guibg=NONE ctermbg=NONE
+-- hi lualine_b_normal guibg=NONE ctermbg=NONE
+-- hi lualine_c_normal guibg=NONE ctermbg=NONE
+-- hi lualine_x_normal guibg=NONE ctermbg=NONE
+-- hi lualine_y_normal guibg=NONE ctermbg=NONE
+-- hi lualine_z_normal guibg=NONE ctermbg=NONE
+--
+-- hi lualine_a_insert guibg=NONE ctermbg=NONE
+-- hi lualine_b_insert guibg=NONE ctermbg=NONE
+-- hi lualine_c_insert guibg=NONE ctermbg=NONE
+--
+-- hi lualine_a_visual guibg=NONE ctermbg=NONE
+-- hi lualine_b_visual guibg=NONE ctermbg=NONE
+-- hi lualine_c_visual guibg=NONE ctermbg=NONE
+-- hi Normal       guibg=NONE
+-- hi NormalNC     guibg=NONE
+-- hi NormalFloat  guibg=NONE
+-- hi Pmenu        guibg=NONE
+-- hi StatusLine   guibg=NONE
+-- ]])
